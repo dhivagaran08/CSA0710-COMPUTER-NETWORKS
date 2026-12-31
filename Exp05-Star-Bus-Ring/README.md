@@ -31,3 +31,7 @@ Three topologies, pings, and the ring before and after removing the cable.
 Star topology with ping and tracert (this run used 192.168.2.x addresses).
 
 ![Star topology output](star-ping.png)
+
+Bus topology: four switches connected in a line, with successful pings.
+
+![Bus topology output](bus-ping.png)

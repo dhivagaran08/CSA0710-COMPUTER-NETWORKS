@@ -33,3 +33,7 @@ Hub simulation, switch simulation, broadcast and MAC table.
 Hub with four PCs and a successful ping.
 
 ![Hub ping output](hub-ping.png)
+
+Switch with four PCs and successful pings.
+
+![Switch ping output](switch-ping.png)

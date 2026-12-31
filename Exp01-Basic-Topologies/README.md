@@ -36,3 +36,7 @@ Each topology, and the ping and tracert output for each.
 Star topology with ping and tracert (this run used 192.168.2.x addresses).
 
 ![Star topology output](star-ping-tracert.png)
+
+Bus topology: four switches connected in a line, with successful pings.
+
+![Bus topology output](bus-ping.png)
