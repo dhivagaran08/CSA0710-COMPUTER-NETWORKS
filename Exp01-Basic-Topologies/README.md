@@ -40,3 +40,16 @@ Star topology with ping and tracert (this run used 192.168.2.x addresses).
 Bus topology: four switches connected in a line, with successful pings.
 
 ![Bus topology output](bus-ping.png)
+
+## More screenshots
+Star topology with a server and three PCs, pinged from the server.
+
+![Star with server](star-server-ping.png)
+
+Star topology with four PCs.
+
+![Star topology](star-topology.png)
+
+ipconfig and ping from PC0.
+
+![ipconfig and ping](pc0-ipconfig-ping.png)
