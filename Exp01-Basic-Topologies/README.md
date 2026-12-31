@@ -31,3 +31,8 @@ All pings succeed. tracert shows a single hop because switches work at Layer 2.
 
 ## Screenshots to add
 Each topology, and the ping and tracert output for each.
+
+## Output
+Star topology with ping and tracert (this run used 192.168.2.x addresses).
+
+![Star topology output](star-ping-tracert.png)

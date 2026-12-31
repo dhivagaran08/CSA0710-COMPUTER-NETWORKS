@@ -28,3 +28,8 @@ The hub repeats each frame to every port. The switch sends a unicast only to the
 
 ## Screenshots to add
 Hub simulation, switch simulation, broadcast and MAC table.
+
+## Output
+Hub with four PCs and a successful ping.
+
+![Hub ping output](hub-ping.png)

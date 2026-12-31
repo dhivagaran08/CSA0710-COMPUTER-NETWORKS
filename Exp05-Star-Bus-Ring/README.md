@@ -26,3 +26,8 @@ All pings succeed. The ring still works after one cable is removed.
 
 ## Screenshots to add
 Three topologies, pings, and the ring before and after removing the cable.
+
+## Output
+Star topology with ping and tracert (this run used 192.168.2.x addresses).
+
+![Star topology output](star-ping.png)
